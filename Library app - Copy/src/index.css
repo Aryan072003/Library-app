@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  /* Warm Neutral Backgrounds */
+  --color-warm-bg: #f5f5f4;
+  --color-warm-surface: #fafaf9;
+
+  /* Structural Accent — Warm Brown (bookshelf / headers) */
+  --color-warm-brown: #92400e;
+  --color-warm-brown-light: #b45309;
+}
